@@ -1,0 +1,13 @@
+node_modules/
+dist/
+# Originales pesados (774 MB+): se conservan fuera del repositorio
+assets/pictures/pictures_ori/
+# Descargas originales de materiales (se regeneran con scripts/fetch_materials.py)
+assets/museum_src/
+# No se necesitan para compilar ni desplegar: se quedan solo en el equipo local
+scripts/
+deploy/
+public/_headers
+.vercelignore
+README.md
+*.tsbuildinfo
